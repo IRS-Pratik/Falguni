@@ -35,9 +35,11 @@
       background-color: #444;
       color: white;
     }
-    #cat {
+    #cat img {
       margin-top: 30px;
-      font-size: 4em; /* Bigger emoji size */
+      max-width: 200px;
+      border-radius: 15px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
     }
   </style>
 </head>
@@ -58,11 +60,11 @@
     let noSize = 1.2;
 
     yesBtn.addEventListener('click', () => {
-      catDiv.textContent = "😺"; // Happy cat emoji
+      catDiv.innerHTML = '<img src="happy-cat.gif" alt="Happy Cat">';
     });
 
     noBtn.addEventListener('click', () => {
-      catDiv.textContent = "😿"; // Sad cat emoji
+      catDiv.innerHTML = '<img src="sad-cat.gif" alt="Sad Cat">';
       yesSize += 0.2;
       noSize -= 0.1;
       yesBtn.style.fontSize = yesSize + "em";
